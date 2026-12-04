@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "build": 43,
-  "url": "https://github.com/MTNRS/AI-Home-Downloads/releases/download/v0.1.0-desktop-preview.43/AIHome-macOS-arm64.dmg",
-  "sha256": "d476cec1edd9af4c909be94617fcc8324e0aa4583b7323c0726a4092a8d4588b",
-  "size": 162274799
+  "build": 46,
+  "url": "https://github.com/MTNRS/AI-Home-Downloads/releases/download/v0.1.0-desktop-preview.46/AIHome-macOS-arm64.dmg",
+  "sha256": "78f830d850ccdb47519ae77a0229670bc29aaaecc47aa6652361eec7840705b0",
+  "size": 162255808
 }
