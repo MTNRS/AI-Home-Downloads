@@ -17,3 +17,13 @@ Un token de entrada o salida consume un token de saldo. La parte no utilizada de
 Las versiones hasta Preview 34 apuntan a las releases del antiguo repositorio, ahora privado. Instala una vez Preview 35 o posterior desde este canal. Las siguientes actualizaciones usarán este repositorio público, con comprobación del tamaño y SHA-256 del instalador. Puedes desactivarlas en Ajustes.
 
 El instalador directo todavía no tiene firma digital; Windows puede mostrar un aviso. Microsoft Store es un canal distinto. Las dependencias y sus licencias acompañan al instalador.
+
+## Preview 40: escritorio multiplataforma
+
+- Windows 10/11 x64: instalador con actualizaciones automáticas.
+- macOS 15+ con Apple Silicon: DMG, sin notarización; instalación manual.
+- Linux x64, glibc 2.35+: paquete tar.gz e instalador por usuario, sin sudo.
+
+[Elegir descarga](https://mtnrs.github.io/AI-Home-Downloads/#descargar) · [Instalación y diferencias](https://mtnrs.github.io/AI-Home-Downloads/platforms.html)
+
+En macOS/Linux las actualizaciones se descargan y verifican, pero requieren abrir el paquete para aplicarlas. La colaboración de estos paquetes usa CPU. El micrófono integrado sigue siendo de Windows; los otros sistemas pueden usar dictado del sistema y respuestas habladas locales. Las recompensas de entrenamiento se liberan solo para bloques aceptados con mejoras medidas y sin regresiones.

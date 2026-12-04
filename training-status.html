@@ -1,9 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI@Home · Resultados del entrenamiento</title><link rel="stylesheet" href="styles.css"></head>
 <body><main class="wrap section"><a class="text-link" href="index.html">← Volver a AI@Home</a>
-<p class="eyebrow">INFORME · 3 DE DICIEMBRE DE 2026</p><h1>Medir antes de publicar.</h1>
+<p class="eyebrow">INFORME · 4 DE DICIEMBRE DE 2026</p><h1>Medir antes de publicar.</h1>
 <p>El modelo publicado todavía no es un asistente conversacional ni de programación fiable. El entrenamiento produce candidatos separados del modelo que atiende a los usuarios.</p>
-<h2>Último experimento de ampliación</h2>
+<h2>Optimización del 4 de diciembre</h2>
+<p>Se compararon tres entrenamientos de 200 pasos, con el mismo presupuesto de ejemplos por paso, desde el mismo padre de investigación de 2.280.576 parámetros. Ese padre obtuvo 87/158 en las pruebas combinadas; no es una comparación directa con el modelo publicado de la tabla del experimento previo.</p>
+<table><thead><tr><th>Configuración</th><th>Aciertos</th><th>Casos antes correctos que perdió</th><th>Código nuevo</th></tr></thead><tbody><tr><td>Base</td><td>88/158</td><td>2</td><td>0/12</td></tr><tr><td>Lotes mayores</td><td>89/158</td><td>1</td><td>0/12</td></tr><tr><td>Dos capas adicionales</td><td>89/158</td><td>1</td><td>0/12</td></tr></tbody></table>
+<p><strong>Los tres candidatos se rechazaron; no se publicaron sus pesos.</strong> El entrenamiento de lotes mayores fue más rápido en esta prueba (81,55 frente a 97,46 segundos), pero la velocidad no compensa la regresión. Las evaluaciones idénticas ahora se reutilizan con controles de integridad. Se han preparado 256 ejemplos revisados adicionales para ciclos futuros.</p>
+<p>También se evaluaron tres bloques distribuidos de ocho trabajos reales cada uno: ninguno produjo mejoras en las pruebas, así que no generaron recompensas. Se devolvieron 2.569 tokens reservados al fondo, sin retirar saldos anteriores de usuarios. La campaña se pausó para cambiar de experimento; el entrenamiento de investigación y los profesores del servidor continuaron.</p>
+<h2>Experimento previo del 3 de diciembre</h2>
 <p>Pesos propios conservados en la inicialización, con ocho nuevas capas residuales que inicialmente no alteran las salidas. De 803.968 a 2.280.576 parámetros. Contexto experimental de 2.048 tokens, todavía sin calidad validada. Entrenamiento CUDA real de 2.000 pasos, con 14.469 ejemplos y repaso de 8.774 anteriores.</p>
 <table><caption>Pruebas diagnósticas, mismo entorno y configuración de generación</caption><thead><tr><th scope="col">Prueba</th><th scope="col">Modelo publicado</th><th scope="col">Candidato</th></tr></thead><tbody>
 <tr><th scope="row">Conversación contextual</th><td>0/12</td><td>0/12</td></tr>
@@ -13,6 +18,6 @@
 </tbody></table>
 <p><strong>Decisión: rechazado para publicación.</strong> Perdió nueve respuestas antes correctas y ganó tres distintas. Comparar solo el total ocultaría esas pérdidas.</p>
 <h2>Qué demuestran estas pruebas</h2><p>Las pruebas de memoria y regresión ya se han usado como diagnóstico; hará falta una evaluación nueva e independiente antes de publicar. Las funciones Python se comprueban mediante un intérprete acotado de expresiones, sin ejecutar código generado en el sistema. Cubren funciones puras sencillas, no proyectos completos ni todos los programas Python. Estos resultados no son una medida de inteligencia general.</p>
-<h2>Qué estamos corrigiendo en la aplicación</h2><p>Preview 38 retira el corte fijo de 128 tokens y conserva el texto parcial cuando se alcanza la capacidad de generación. No convierte el contexto en ilimitado ni sustituye nuestro modelo por uno externo. Los límites de colaboración de CPU y RAM ya están implementados en las pruebas locales. La descarga pública es Preview 39 e incluye memoria privada por conversación, sin publicar pesos nuevos.</p>
+<h2>Qué estamos corrigiendo en la aplicación</h2><p>Preview 38 retira el corte fijo de 128 tokens y conserva el texto parcial cuando se alcanza la capacidad de generación. No convierte el contexto en ilimitado ni sustituye nuestro modelo por uno externo. Los límites de colaboración de CPU y RAM ya están implementados en las pruebas locales. La descarga pública es Preview 40 e incluye memoria privada por conversación, sin publicar pesos nuevos.</p>
 <p>El código permanece privado. Esta página publica resultados resumidos, sin conversaciones privadas, datos del corpus ni credenciales.</p>
 </main></body></html>
