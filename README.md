@@ -27,3 +27,7 @@ El instalador directo todavía no tiene firma digital; Windows puede mostrar un 
 [Elegir descarga](https://mtnrs.github.io/AI-Home-Downloads/#descargar) · [Instalación y diferencias](https://mtnrs.github.io/AI-Home-Downloads/platforms.html)
 
 En macOS/Linux las actualizaciones se descargan y verifican, pero requieren abrir el paquete para aplicarlas. La colaboración de estos paquetes usa CPU. El micrófono integrado sigue siendo de Windows; los otros sistemas pueden usar dictado del sistema y respuestas habladas locales. Las recompensas de entrenamiento se liberan solo para bloques aceptados con mejoras medidas y sin regresiones.
+
+## Preview 42: atajos de Mac y tokens de bienvenida
+
+Mac usa Command (⌘) en buscar, guardar, nueva conversación y ajustes. Windows/Linux conservan Ctrl. Todas las cuentas reciben una sola vez 1.000.000 de tokens de bienvenida; también las existentes. No se repite al iniciar sesión ni vincular proveedores. El bono no representa trabajo de cómputo y ya está activo en el servidor. No hay nuevos pesos del modelo publicados.
