@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "build": 40,
-  "url": "https://github.com/MTNRS/AI-Home-Downloads/releases/download/v0.1.0-desktop-preview.40/AIHome-Linux-x64.tar.gz",
-  "sha256": "59e58ec405eec0d04b923280ff585095a22bd073f3f1fd885e348c03a1633256",
-  "size": 264353862
+  "build": 41,
+  "url": "https://github.com/MTNRS/AI-Home-Downloads/releases/download/v0.1.0-desktop-preview.41/AIHome-Linux-x64.tar.gz",
+  "sha256": "26d0889d5f7436e96a0cf817bf667c528968e30a6db0b9da90d4450f4909305b",
+  "size": 264353694
 }

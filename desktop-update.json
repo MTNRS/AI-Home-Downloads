@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "build": 40,
-  "url": "https://github.com/MTNRS/AI-Home-Downloads/releases/download/v0.1.0-desktop-preview.40/AIHome-Setup-Windows-x64.exe",
-  "sha256": "5906ef4be99de176b85abd98b42c39b67adb7086bff2a94ce1749eb5c5c764ad",
-  "size": 124490144
+  "build": 41,
+  "url": "https://github.com/MTNRS/AI-Home-Downloads/releases/download/v0.1.0-desktop-preview.41/AIHome-Setup-Windows-x64.exe",
+  "sha256": "5a77ec5693e916a6ca763b9f3739d87c7b3b0e667313c6010462d49a96192a4e",
+  "size": 124489351
 }
