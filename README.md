@@ -31,3 +31,7 @@ En macOS/Linux las actualizaciones se descargan y verifican, pero requieren abri
 ## Preview 42: atajos de Mac y tokens de bienvenida
 
 Mac usa Command (⌘) en buscar, guardar, nueva conversación y ajustes. Windows/Linux conservan Ctrl. Todas las cuentas reciben una sola vez 1.000.000 de tokens de bienvenida; también las existentes. No se repite al iniciar sesión ni vincular proveedores. El bono no representa trabajo de cómputo y ya está activo en el servidor. No hay nuevos pesos del modelo publicados.
+
+## Preview 43: trackpad
+
+Desplazamiento de precisión en chat, navegación y ajustes; panorámica horizontal y vertical del grafo de memoria, zoom con Command (Mac) o Control (Windows/Linux), botones + / − / Centrar. No incluye pellizco nativo. Verificación con trackpad físico de Mac pendiente. Sin cambios en pesos del modelo.
